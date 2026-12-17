@@ -11,7 +11,8 @@
 
 #### Currently Working On
 - **Hexapod robot** (6-legged walking robot) with **Phoenix** — starting soon
-- Cleaning up and uploading my gesture-controlled virtual mouse and volume controller
+- - [gesture-controller](https://github.com/garvit-jain404/gesture-controller) — real-time hand-gesture cursor and Windows volume controller (`Python`, `OpenCV`, `MediaPipe`)
+
 
 #### Connect
 - [LinkedIn](https://www.linkedin.com/in/garvit-jain404)
