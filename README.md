@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Garvit Jain
 
-<!--
-**garvit-jain404/garvit-jain404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+1st-year B.Tech Computer Science and Engineering student at **The LNM Institute of Information Technology (LNMIIT)**, Jaipur.
 
-Here are some ideas to get you started:
+- Building real-time computer vision and human-computer interaction tools with **Python**, **OpenCV**, and **MediaPipe**
+- Practicing core algorithms and data structures in **C** on LeetCode
+- Member of **Phoenix** (Robotics Club) at LNMIIT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+`Python` • `OpenCV` • `MediaPipe` • `NumPy` • `C`
+
+#### Currently Working On
+- **Hexapod robot** (6-legged walking robot) with **Phoenix** — starting soon
+- Cleaning up and uploading my gesture-controlled virtual mouse and volume controller
+
+#### Connect
+- [LinkedIn](https://www.linkedin.com/in/garvit-jain404)
