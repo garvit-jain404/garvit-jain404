@@ -9,9 +9,12 @@
 #### Tech Stack
 `Python` • `OpenCV` • `MediaPipe` • `NumPy` • `C`
 
+#### Projects
+- [gesture-controller](https://github.com/garvit-jain404/gesture-controller) — real-time hand-gesture cursor and Windows volume controller (`Python`, `OpenCV`, `MediaPipe`)
+
 #### Currently Working On
 - **Hexapod robot** (6-legged walking robot) with **Phoenix** — starting soon
-- - [gesture-controller](https://github.com/garvit-jain404/gesture-controller) — real-time hand-gesture cursor and Windows volume controller (`Python`, `OpenCV`, `MediaPipe`)
+
 
 
 #### Connect
